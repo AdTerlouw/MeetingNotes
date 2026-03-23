@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting Transcripts</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #000000;
+      background: #fff;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid #E5E7EB;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #0051FF;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #6B7280;
+    }
+
+    .meetings-list {
+      list-style: none;
+    }
+
+    .meeting-item {
+      padding: 24px 0;
+      border-bottom: 1px solid #E5E7EB;
+    }
+
+    .meeting-item:last-child {
+      border-bottom: none;
+    }
+
+    .meeting-link {
+      text-decoration: none;
+      display: block;
+    }
+
+    .meeting-link:hover .meeting-title {
+      color: #0051FF;
+    }
+
+    .meeting-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #000000;
+      margin-bottom: 4px;
+      transition: color 0.15s ease;
+    }
+
+    .meeting-meta {
+      font-size: 14px;
+      color: #6B7280;
+    }
+
+    .meeting-number {
+      color: #9CA3AF;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meeting Transcripts</h1>
+    <div class="subtitle">Order Types Challenge — Product Team Discussions</div>
+  </header>
+
+  <main>
+    <ul class="meetings-list">
+      <li class="meeting-item">
+        <a href="meeting-01-problem-framing.html" class="meeting-link">
+          <div class="meeting-title">
+            <span class="meeting-number">01</span>
+            Problem Framing — Order Types Challenge
+          </div>
+          <div class="meeting-meta">Friday, March 21, 2026</div>
+        </a>
+      </li>
+      <li class="meeting-item">
+        <a href="meeting-02-concept-review.html" class="meeting-link">
+          <div class="meeting-title">
+            <span class="meeting-number">02</span>
+            Concept Review — Prototype Feedback
+          </div>
+          <div class="meeting-meta">Sunday, March 22, 2026</div>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
